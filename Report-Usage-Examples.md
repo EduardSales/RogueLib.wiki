@@ -54,3 +54,18 @@ WHERE Type = 'sword';
 
 >  **Note:** If you need more help or clarification, you can check the official SQL Server guide on how to [import CSV files using the Flat File Wizard](https://learn.microsoft.com/en-us/sql/relational-databases/import-export/import-flat-file-wizard?view=sql-server-ver17).
 
+## PDF Report
+The `.pdf` version offers a clean, visual layout of the session data. It's suitable for:
+- Sharing with others (e.g. via email) for progress review or documentation.
+- Keeping a permanent and uneditable version of a session.
+
+This version is ideal when you want a **quick overview** of a run without modifying the contents.
+
+## TXT Report
+The `.txt` report contains the same session data in a plain text format. It's useful for:
+- Making **quick annotations** or edits.
+- Copying and pasting specific parts of the report into other tools or formats.
+
+You can open it with any text editor like Notepad, VS Code, or similar.
+
+>  **Tip:** All three formats (CSV, PDF, and TXT) can be generated at once. Choose whichever suits your workflow best.
