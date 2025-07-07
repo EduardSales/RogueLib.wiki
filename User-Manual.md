@@ -155,6 +155,8 @@ Vault.Instance.GetCurrentRun().AddError("Some unexpected error");
 
 ## Generate Report
 
+Click here for a [Report usage](https://github.com/EduardSales/RogueLib/wiki/Report-Usage-Examples).
+
 When the player finishes the testing session, you can generate a report summarizing all the data from all runs during that session.
 
 Available methods:
@@ -163,7 +165,7 @@ Available methods:
   Generates a PDF report.
 
 - GenerateTXTReport(string path)
-  Generates a plain text report.
+  Generates a plain TXT report.
 
 - GenerateCSVReport(string path)
   Generates a CSV report.
