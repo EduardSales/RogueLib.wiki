@@ -1,3 +1,5 @@
+This demo is intended for unity 6000.0.38f1
+
 ## Demo installation 
 You can download a demo package to quickly test the library in Unity:
 
