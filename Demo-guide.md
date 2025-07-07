@@ -69,3 +69,4 @@ By default, the interface saves reports in `Application.persistentDataPath`, usi
 
 If you would like to change the default save path, you can edit the `GenerateReport` function at the end of the `GameController` script and specify a new path there.
 
+Click here for a guide on [Report usage](https://github.com/EduardSales/RogueLib/wiki/Report-Usage-Examples).
