@@ -103,7 +103,7 @@ ItemDefinition.DefineItemTypes("Swords", "Damage", "Poison");
 Then you can add an item of that type:
 
 ```c#
-Vault.Instance.GetCurrentRun().AddItem(new Item("Swords", "Iron Sword", 5, "Poisoned"));
+Vault.Instance.GetCurrentRun().AddItem(new Item("Swords", "Iron Sword", 5, "True"));
 ```
 
 ### PickUps
